@@ -1,0 +1,254 @@
+/* ===============================
+   GLOBAL STYLES
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===============================
+   BACKGROUND IMAGE
+================================ */
+body {
+    background-image: url("../assets/focus.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: black;
+    padding: 20px;
+}
+
+/* ===============================
+   DARK OVERLAY
+================================ */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    opacity: 0.6;
+    z-index: -1;
+}
+
+/* ===============================
+   MAIN CONTENT CONTAINER
+================================ */
+.main-container {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px black;
+    max-width: 1100px;
+    margin: auto;
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+/* ===============================
+   HEADER
+================================ */
+header {
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    letter-spacing: 2px;
+}
+
+/* ===============================
+   LINKS & BUTTONS
+================================ */
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button,
+a.button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover,
+a.button:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+/* ===============================
+   TABLE STYLING
+================================ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-top: 20px;
+    box-shadow: 0 0 10px black;
+}
+
+th {
+    background-color: black;
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid black;
+}
+
+tr:hover {
+    background-color: white;
+    box-shadow: inset 0 0 5px black;
+}
+
+/* ===============================
+   FORMS
+================================ */
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: black;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border-radius: 6px;
+    border: 1px solid black;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    box-shadow: 0 0 5px black;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+    margin-top: 30px;
+    text-align: center;
+    color: black;
+    font-size: 14px;
+}
+.status.active {
+    color: green;
+}
+
+.status.inactive {
+    color: red;
+}
+/* ===============================
+   LOGIN PAGE STYLING
+================================ */
+
+.login-container {
+    max-width: 420px;
+    margin: 100px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px black;
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* ===============================
+   ERROR MESSAGE
+================================ */
+.error {
+    background-color: #ffe6e6;
+    color: red;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* ===============================
+   LOGOUT BUTTON (HEADER)
+================================ */
+.logout-box {
+    text-align: right;
+    margin-bottom: 10px;
+}
+
+.logout-box a {
+    background-color: black;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.logout-box a:hover {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+
+/* ===============================
+   ANIMATION
+================================ */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
